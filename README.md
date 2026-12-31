@@ -9,6 +9,15 @@ places every article in a "topic space" by what it's actually about, and
 lets readers browse by theme and associate editors find reviewers by
 expertise instead of by memory.
 
+
+> **31 December 2026.** The app no longer reads `data/corpus.json`: since
+> 3 September it reads the shared corpus in The Writer's Trellis database over
+> `CORPUS_DATABASE_URL` (see `src/lib/corpus-db.ts`), refreshed every Monday by
+> that project's pipeline. The weekly `refresh-data.yml` job that rebuilt
+> `data/corpus.json` has been removed. The file stays only because the static
+> demo under `demo/` still loads it; it is no longer updated. The pipeline
+> descriptions below are historical.
+
 ## Where the literature comes from
 
 Since 3 September 2026 this app reads its corpus from the Writer's Trellis
